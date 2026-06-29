@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rohith D | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-wrapper">
+        <aside class="sidebar">
+            <div class="profile-sticky">
+                <div class="avatar-wrapper">
+                    <img src="WhatsApp Image 2026-06-23 at 12.56.01 PM.jpeg" alt="Rohith D" class="profile-avatar">
+                </div>
+                <h1 class="profile-name">ROHITH D </h1>
+                <p class="profile-tagline">COMPUTER SCIENCE STUDENT</p>
+                
+                <button id="show-contact-btn" class="action-btn">Quick Connect</button>
+                
+                <div id="contact-popup" class="sidebar-popup">
+                    <p>📱 9840220389</p>
+                    <p>✉️ rohithdamu06@gmail.com</p>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <section class="card animate-card">
+                <h2 class="section-title">About Me</h2>
+                <p class="lead-text">
+                    I am an engineering student specialized in Computer Science and Engineering. 
+                    Passionate about building intuitive user interfaces, script programming, 
+                    and learning backend database systems.
+                </p>
+            </section>
+
+            <section class="card animate-card">
+                <h2 class="section-title">Academic Profile</h2>
+                <div class="metrics-grid">
+                    <div class="metric-item">
+                        <span class="metric-label">Institution</span>
+                        <span class="metric-value">Rajalakshmi Engineering College</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-label">Timeline</span>
+                        <span class="metric-value">2024 - 2028</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-label">Domain Focus</span>
+                        <span class="metric-value">Full stack developer</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-label">Performance</span>
+                        <span class="metric-value">7.5 CGPA</span>
+                    </div>
+                </div>
+            </section>
+
+            <div class="split-row">
+                <section class="card compact-card animate-card">
+                    <h2 class="section-title">Technical Capabilities</h2>
+                    <ul class="badge-list">
+                        <li>HTML5</li>
+                        <li>C Programming</li>
+                        <li>Java Engine</li>
+                        <li>Python Scripting</li>
+                    </ul>
+                </section>
+
+                <section class="card compact-card animate-card">
+                    <h2 class="section-title">Interests & Focus</h2>
+                    <ul class="bullet-list">
+                        <li>UI Prototyping</li>
+                        <li>Logic Optimization</li>
+                        <li>Open Source Tools</li>
+                    </ul>
+                </section>
+            </div>
+
+            <section class="card form-card animate-card">
+                <h2 class="section-title">Drop Me a Message</h2>
+                <form id="portfolio-contact-form" class="custom-form" novalidate>
+                    <div class="input-row">
+                        <div class="input-field-group">
+                            <input type="text" id="form-name" required placeholder=" ">
+                            <label for="form-name">Full Name</label>
+                            <span class="error-msg" id="name-error">Please enter your name</span>
+                        </div>
+                        <div class="input-field-group">
+                            <input type="email" id="form-email" required placeholder=" ">
+                            <label for="form-email">Email Address</label>
+                            <span class="error-msg" id="email-error">Please enter your email address</span>
+                        </div>
+                    </div>
+                    <div class="input-field-group">
+                        <input type="tel" id="form-phone" required placeholder=" ">
+                        <label for="form-phone">Phone Number</label>
+                        <span class="error-msg" id="phone-error">Please enter your phone number</span>
+                    </div>
+                    
+                    <div class="input-field-group">
+                        <textarea id="form-message" rows="4" placeholder=" "></textarea>
+                        <label for="form-message">Your Message</label>
+                        <span class="error-msg" id="message-error">Please type a message</span>
+                    </div>
+                    
+                    <button type="submit" class="form-submit-button">Send Details</button>
+                </form>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
